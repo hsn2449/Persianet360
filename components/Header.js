@@ -1,0 +1,2 @@
+import React from "react";
+export default function Header() { return (<header className="flex justify-between items-center p-6 bg-orange-400 text-white"><h1 className="text-2xl font-bold">پرشیانت۳۶۰</h1><nav className="space-x-4"><a href="#destinations" className="hover:underline">مقاصد</a><a href="#virtual-tours" className="hover:underline">تورهای مجازی</a><a href="#blog" className="hover:underline">بلاگ</a><a href="#contact" className="hover:underline">تماس</a></nav></header>); }
